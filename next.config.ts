@@ -32,6 +32,10 @@ const nextConfig: NextConfig = {
       {
         source: '/records/training',
         destination: '/pages/training',
+      },
+      {
+        source: '/records/happy-birthday',
+        destination: '/pages/happy-birthday',
       }
     ]
   }
